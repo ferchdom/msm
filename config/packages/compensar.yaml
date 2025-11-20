@@ -1,0 +1,21 @@
+parameters:
+    compensar:
+        token_url: '%env(COMPENSAR_AUTH_URL)%'
+        client_id: '%env(COMPENSAR_CLIENT_ID)%'
+        client_secret: '%env(COMPENSAR_CLIENT_SECRET)%'
+        grant_type: '%env(COMPENSAR_GRANT_TYPE)%'
+        scope: '%env(COMPENSAR_SCOPE)%'
+
+        affiliate_url: '%env(COMPENSAR_AFFILIATE_URL)%'
+        prescription_authorize_url: '%env(COMPENSAR_AUTHORIZE_PRESCRIPTION_URL)%'
+        prescription_url: '%env(COMPENSAR_PRESCRIPTION_URL)%'
+
+        CodEPS: '%env(COMPENSAR_EPS_CODE)%'
+        NitPrestador: '%env(COMPENSAR_NITPRESTADOR)%'
+        PuntoAtencion: '%env(COMPENSAR_PUNTOATENCION)%'
+
+        SKey: '%env(COMPENSAR_SKEY)%'
+        UserName: '%env(COMPENSAR_USERNAME)%'
+        UserPass: '%env(COMPENSAR_USERPASS)%'
+
+        sApl: '%env(COMPENSAR_APPLICATION)%'

@@ -1,0 +1,9 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:sas="http://WSCOMEPS/SAS">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <sas:Autorizacion>
+            <sas:sApl>{{ application_code  }}</sas:sApl>
+            <sas:sXml><![CDATA[{{ xml|raw }}]]></sas:sXml>
+        </sas:Autorizacion>
+    </soapenv:Body>
+</soapenv:Envelope>

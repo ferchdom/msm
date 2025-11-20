@@ -1,0 +1,32 @@
+<CAutServiciosSalud>
+    <Encabezado>
+        <GlnIPS>{{ identification }}</GlnIPS>
+        <GlnEPS>{{ eps }}</GlnEPS>
+        <GlnPuntoAtencion>{{ pharmacy }}</GlnPuntoAtencion>
+        <Fecha>{{ "now"|date("Ymd") }}</Fecha>
+        <Numero>1</Numero>
+        <FechaNacimiento>{{ birth_date }}</FechaNacimiento>
+        <TIDPaciente>{{ affiliate_document_type }}</TIDPaciente>
+        <IDPaciente>{{ affiliate_document_number }}</IDPaciente>
+        <IDDiagnostico>{{ diagnosis }}</IDDiagnostico>
+        <TipoServ>MED</TipoServ>
+        <Servicio>{{ service }}</Servicio>
+        <CausaExterna>13</CausaExterna>
+        <Telefono>{{ phone }}</Telefono>
+        <IDRemitente>{{ provider_id }}</IDRemitente>
+        <TIDMedico>{{ provider_type }}</TIDMedico>
+        <IDMedico>{{ provider_id }}</IDMedico>
+        <IdUsuarioAutorizacion>{{ provider_id }}</IdUsuarioAutorizacion>
+        <PYP>0</PYP>
+    </Encabezado>
+
+    {% for product in products %}
+        <Detalle>
+            <CodMedicamento>{{ product.id }}</CodMedicamento>
+            <Posologia>{{ product.posology }}</Posologia>
+            <Cantidad>{{ product.quantity }}</Cantidad>
+            <NoFormulasPostfechadas>{{ product.postponed_prescriptions|default('') }}</NoFormulasPostfechadas>
+            <IntervaloDeFormulacion>{{ product.formulation_interval|default('') }}</IntervaloDeFormulacion>
+        </Detalle>
+    {% endfor %}
+</CAutServiciosSalud>

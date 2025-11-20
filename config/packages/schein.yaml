@@ -1,0 +1,4 @@
+parameters:
+    schein:
+        bucket: '%env(SCHEIN_STORAGE_URL)%'
+        token: '%env(SCHEIN_STORAGE_SAVE_TOKEN)%'

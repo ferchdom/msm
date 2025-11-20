@@ -1,0 +1,11 @@
+framework:
+    cache:
+        app: cache.adapter.apcu
+
+        system: cache.adapter.apcu
+
+        pools:
+            doctrine.result_cache_pool:
+                adapter: cache.adapter.apcu
+            doctrine.system_cache_pool:
+                adapter: cache.adapter.apcu

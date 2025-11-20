@@ -1,0 +1,18 @@
+nelmio_api_doc:
+    type_info: true
+    use_validation_groups: true
+    documentation:
+        info:
+            title: Offimedicas Self-Service API
+            description: API that enables medication dispensing through self-service by members, including automatic validations with the Health Insurance Provider (HMO).
+            version: 1.0.0
+        components:
+            securitySchemes:
+                Bearer:
+                    type: http
+                    scheme: bearer
+                    bearerFormat: UUID
+                    description: 'UUID authentication token. Example: Authorization: Bearer 550e8400-e29b-41d4-a716-446655440000'
+    areas:
+        path_patterns:
+            - ^/(?!(docs(/|$)|_|sse))
